@@ -1,0 +1,44 @@
+body {
+    font-family: 'Inter', sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.font-oswald {
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.carrusel-img {
+    height: 380px;
+    object-fit: cover;
+}
+
+.servicio-img {
+    height: 190px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.servicio-card:hover .servicio-img {
+    transform: scale(1.05);
+}
+
+.producto-img {
+    height: 170px;
+    object-fit: cover;
+}
+
+.trabajo-img {
+    height: 430px;
+    object-fit: cover;
+}
+
+[data-bs-theme="dark"] .navbar,
+[data-bs-theme="dark"] footer {
+    background-color: #141414;
+}
+
+[data-bs-theme="light"] .navbar,
+[data-bs-theme="light"] footer {
+    background-color: #f8f9fa;
+}
